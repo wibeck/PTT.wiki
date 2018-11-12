@@ -1,6 +1,6 @@
 Welcome to the PTT wiki!
 (PTT = **P**roto**T**ype **T**ester)
-* Goal: provide a Tool for user-studies that helps to 
+* Goal: provide a tool for user-studies that helps to 
    * record user-interactions with a prototype, 
    * conduct surveys (pretest-, post-task and post-test),
    * analyze the recorded data 
